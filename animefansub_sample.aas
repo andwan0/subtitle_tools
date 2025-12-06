@@ -1,0 +1,15 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TC-Fansub, Noto Sans CJK TC, 55, &H00FFFFFF, &H000000FF, &H00111111, &H64000000, 0, 0, 0, 0, 100, 100, 0, 0, 1, 4, 1, 2, 20, 20, 40, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:31.50,0:00:34.20,Default,,0,0,0,,-嘿嘿嘿嘿-嘿嘿嘿嘿
+
